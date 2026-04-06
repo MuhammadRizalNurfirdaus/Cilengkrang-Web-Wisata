@@ -26,7 +26,7 @@
     "globals": "^16.5.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.57.1",
-    "vite": "^8.0.1"
+    "vite": "^8.0.5"
   },
   "overrides": {
     "flatted": "^3.4.2"
